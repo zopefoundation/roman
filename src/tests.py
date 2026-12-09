@@ -42,16 +42,34 @@ class TestRoman(unittest.TestCase):
             self.assertEqual(roman.fromRoman(num_roman), num_arabic,
                              f'{num_roman} should be {num_arabic}')
 
+    def test_fromRoman_ignores_surrounding_whitespace(self):
+        cases = (
+            ('IV\n', 4),
+            ('IV\r\n', 4),
+            ('IV ', 4),
+            (' IV', 4),
+            ('\tiv\n\n', 4),
+            (' n\n', 0),
+        )
+        for value, expected in cases:
+            with self.subTest(value=value):
+                self.assertEqual(roman.fromRoman(value), expected)
+
     def test_fromRoman_errors(self):
-        self.assertRaises(
-            roman.InvalidRomanNumeralError, roman.fromRoman, '')
-        self.assertRaises(
-            roman.InvalidRomanNumeralError, roman.fromRoman, 'Q12')
-        self.assertRaises(
-            roman.InvalidRomanNumeralError,
-            roman.fromRoman,
-            'n',
-            special_case=False)
+        cases = (
+            ('', {}),
+            (' \n', {}),
+            ('I V', {}),
+            ('Q12', {}),
+            ('n', {'special_case': False}),
+        )
+        for value, kwargs in cases:
+            with self.subTest(value=value, **kwargs):
+                self.assertRaises(
+                    roman.InvalidRomanNumeralError,
+                    roman.fromRoman,
+                    value,
+                    **kwargs)
 
     def test_parse_args(self):
         sys.argv = ['roman', '10']

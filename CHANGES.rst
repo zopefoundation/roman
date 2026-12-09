@@ -6,6 +6,9 @@ Change log
 
 - Move package metadata from setup.py to pyproject.toml.
 
+- Ignore leading and trailing whitespace in ``fromRoman``.
+  (`#37 <https://github.com/zopefoundation/roman/issues/37>`_)
+
 
 5.2 (2025-11-11)
 ----------------
