@@ -98,6 +98,7 @@ def fromRoman(s: str, special_case: bool = True) -> int:
 
     Parameters:
         s (str): The Roman numeral string to convert.
+            Leading and trailing whitespace is ignored.
         special_case (bool, optional): If True (default),
             interprets 'N' as 0 for the special case of zero.
 
@@ -107,6 +108,8 @@ def fromRoman(s: str, special_case: bool = True) -> int:
     Raises:
         InvalidRomanNumeralError: If the input is not a valid Roman numeral.
     """
+
+    s = s.strip()
 
     if not s:
         raise InvalidRomanNumeralError('Input cannot be blank')
