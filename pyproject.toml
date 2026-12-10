@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "roman"
-version = "5.3.dev0"
+version = "5.3"
 description = "Integer to Roman numerals converter"
 license = "ZPL-2.1"
 classifiers = [
