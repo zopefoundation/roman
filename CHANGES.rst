@@ -1,6 +1,12 @@
 Change log
 ==========
 
+5.4 (unreleased)
+----------------
+
+- Nothing changed yet.
+
+
 5.3.post0 (2026-12-10)
 ----------------------
 
