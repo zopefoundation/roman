@@ -1,8 +1,8 @@
 Change log
 ==========
 
-5.4 (unreleased)
-----------------
+5.3.post0 (2026-12-10)
+----------------------
 
 - Actually release 5.3. (mistake in release workflow)
 
