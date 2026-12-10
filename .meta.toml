@@ -19,3 +19,6 @@ testenv-skip-test-extra = true
 
 [coverage]
 fail-under = 100
+
+[pypi]
+trusted-publishing = true
