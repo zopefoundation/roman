@@ -4,7 +4,7 @@ Change log
 5.4 (unreleased)
 ----------------
 
-- Nothing changed yet.
+- Actually release 5.3. (mistake in release workflow)
 
 
 5.3 (2026-12-10)
