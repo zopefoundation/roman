@@ -4,7 +4,8 @@ Change log
 5.4 (unreleased)
 ----------------
 
-- Nothing changed yet.
+- Do not install the top-level test module in wheels.
+  Keep it in source distributions so the test suite remains available.
 
 
 5.3.post0 (2026-12-10)
